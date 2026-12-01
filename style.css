@@ -1,0 +1,122 @@
+/* 1. Page Wrapper */
+body {
+ display: flex;
+  flex-direction: column; /* Stacks search bar on top, result card below */
+  justify-content: center;
+  align-items: center;
+  gap: 30px;              /* Space between search bar and result card */
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f6f8;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+/* 2. Main Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+  width: 100%;
+  max-width: 500px; /* Keeps it from getting too wide on large desktops */
+}
+
+/* 3. Input & Button Group */
+.input-group {
+  display: flex;
+  gap: 8px;
+  width: 100%; /* Lets the group fill the container width */
+}
+
+/* 4. Individual Elements */
+.input-group input {
+  flex: 1; /* Makes the textbox stretch to fill available space */
+  padding: 10px;
+  border: 1px solid #575555;
+  border-radius:6px;
+  font-size:16px;
+}
+
+.input-group input:focus{
+   border-color:#007bff;
+   box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+   outline:none;
+}
+
+.input-group button {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: #fff;
+  border:none;
+  border-radius:6px;
+  font-weight:600;
+  transition: background-color 0.2s;
+}
+
+.input-group button:hover {
+  background-color: #0056b3; 
+}
+
+/* 5. Mobile Responsiveness (Screens 480px or smaller) */
+@media (max-width: 480px) {
+  .input-group {
+    flex-direction: column; /* Stacks textbox and button vertically on phones */
+  }
+}
+
+/* =========================================
+   6. Pokémon Card Styling 
+   ========================================= */
+
+#result {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* To show card at centre of the screen */
+}
+
+.pokemon-card {
+  max-width: 300px;
+  width: 100%;
+  background-color: #ffffff; /* light white background of card */
+  border: 1px solid #e1e4e8;
+  border-radius: 16px;       /* Rounded corners */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08); /* Soft shadow */
+  padding: 24px;             /* Inside padding */
+  text-align: center;        /* To put text and image at centre */
+}
+
+/* To fix size of image */
+.pokemon-img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;       /* 'contain' is used to not to cut Pokemon Sprites */
+  margin-bottom: 10px;
+}
+
+/* Pokémon heading */
+.pokemon-card h2 {
+  margin: 10px 0 15px 0;     /* above and below margin on heading */
+  text-transform: capitalize; /* It shows 'pikachu' to 'Pikachu' automatically */
+  color: #222;
+}
+
+/* Height, Weight, and Type */
+.pokemon-card p {
+  margin: 8px 0;             /* space between each paragraph <p></p> */
+  color: #555;
+  font-size: 16px;
+}
+
+.pokemon-card ul{
+  list-style: none;
+  padding: 0;
+}
+
+.error{
+  color:red;
+  font-weight: bold;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pokémon Explorer</h1>
+      <div class="input-group">
+        <input id="search" type="text" placeholder="Enter a name, e.g. pikachu">
+        <button id="searchBtn">Search</button>
+      </div>
+      <p id="message"></p>
+      <div id="result">
+        <div hidden id="pokemonCard" class="pokemon-card">
+          <img id="pokemonImg" alt="" src="" class="pokemon-img">
+          <h2 id="pokemonName">Welcome, PokeMon</h2>
+          <p>Height: <span id="pokemonHeight"></span></p>
+          <p>Weight: <span id="pokemonWeight"></span></p>
+          <p>Type: <span id="pokemonType"></span></p>
+          <h3>Stats</h3>
+          <ul id="pokemonStats">
+
+          </ul>
+        </div>
+      </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
